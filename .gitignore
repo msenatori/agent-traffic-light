@@ -1,0 +1,4 @@
+__pycache__/
+.capacity.json
+.env*
+.private/
